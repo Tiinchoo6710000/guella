@@ -466,10 +466,8 @@ export default function PaginaPublica() {
         </div>
 
         {/* Footer legal discreto */}
-        <div className="text-center mt-6 text-xs text-slate-500 flex flex-col sm:flex-row items-center justify-center gap-1.5 sm:gap-2">
+        <div className="text-center mt-6 text-xs text-slate-500">
           <span>© {new Date().getFullYear()} Güella</span>
-          <span className="hidden sm:inline">•</span>
-          <span>Tecnología de Docta Carbon</span>
         </div>
       </footer>
     </div>
