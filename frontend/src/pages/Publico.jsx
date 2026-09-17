@@ -191,13 +191,11 @@ export default function PaginaPublica() {
           )}
 
           {/* Estado del Cálculo: Verificado vs Estimado */}
-          <div className={`flex items-center justify-center md:shrink-0 gap-1.5 px-3 py-2 md:py-1.5 rounded-xl md:rounded-full shadow-sm backdrop-blur-sm whitespace-nowrap ${
-            !datos.cantidad_asistentes ? 'col-span-2 md:col-span-1' : ''
-          } ${
-            esVerificado
+          <div className={`flex items-center justify-center md:shrink-0 gap-1.5 px-3 py-2 md:py-1.5 rounded-xl md:rounded-full shadow-sm backdrop-blur-sm whitespace-nowrap ${!datos.cantidad_asistentes ? 'col-span-2 md:col-span-1' : ''
+            } ${esVerificado
               ? 'bg-emerald-950/40 border border-emerald-800/40 text-emerald-400'
               : 'bg-slate-900/80 border border-slate-800 text-slate-300'
-          }`}>
+            }`}>
             {esVerificado ? (
               <>
                 <svg className="w-4 h-4 text-emerald-400 shrink-0" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24">
@@ -442,9 +440,6 @@ export default function PaginaPublica() {
                   <span className="text-2xl sm:text-3xl font-black text-transparent bg-clip-text bg-gradient-to-r from-emerald-400 to-teal-300 leading-none">
                     G
                   </span>
-                  <span className="text-[6.5px] font-bold text-emerald-400 uppercase tracking-widest mt-1">
-                    VERIFICADO
-                  </span>
                 </div>
               </div>
               {/* Checkmark badge */}
@@ -455,13 +450,16 @@ export default function PaginaPublica() {
               </div>
             </div>
 
-            {/* Contenido descriptivo limpio */}
-            <div className="flex-1 space-y-1.5">
+            {/* Contenido descriptivo */}
+            <div className="flex-1 space-y-2">
               <h3 className="text-base sm:text-lg font-bold text-white tracking-tight">
-                Medición y Verificación realizada por <span className="text-transparent bg-clip-text bg-gradient-to-r from-emerald-400 to-teal-300">Güella</span>
+                Medición realizada con <span className="text-transparent bg-clip-text bg-gradient-to-r from-emerald-400 to-teal-300">Güella</span>
               </h3>
               <p className="text-xs sm:text-sm text-slate-300 leading-relaxed">
-                Este reporte y los resultados de huella de carbono fueron calculados, auditados y validados por <strong>Güella</strong>, garantizando la precisión técnica y la trazabilidad de los datos ambientales del evento.
+                Este resultado fue calculado a partir de los datos declarados por el productor y los factores de emisión configurados en Güella. La plataforma registra la metodología, la versión del cálculo y la trazabilidad de la información utilizada.
+              </p>
+              <p className="text-xs sm:text-sm text-slate-400 font-medium pt-1 border-t border-slate-800/60">
+                Medido con <span className="text-emerald-400 font-semibold">Güella</span> tecnología de <span className="text-white font-semibold">Docta Carbon</span>.
               </p>
             </div>
           </div>
@@ -469,9 +467,9 @@ export default function PaginaPublica() {
 
         {/* Footer legal discreto */}
         <div className="text-center mt-6 text-xs text-slate-500 flex flex-col sm:flex-row items-center justify-center gap-1.5 sm:gap-2">
-          <span>© {new Date().getFullYear()} Güella MRV Platform</span>
+          <span>© {new Date().getFullYear()} Güella</span>
           <span className="hidden sm:inline">•</span>
-          <span>Plataforma de Medición, Reporte y Verificación de Huella de Carbono</span>
+          <span>Tecnología de Docta Carbon</span>
         </div>
       </footer>
     </div>

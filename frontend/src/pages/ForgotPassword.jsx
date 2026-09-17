@@ -2,6 +2,24 @@ import { useState } from 'react'
 import { Link } from 'react-router-dom'
 import clienteApi from '../api/clienteApi'
 
+function enmascararEmail(correo) {
+  if (!correo || typeof correo !== 'string' || !correo.includes('@')) return correo
+  const partes = correo.split('@')
+  const usuario = partes[0]
+  const dominio = partes.slice(1).join('@')
+
+  if (usuario.length <= 1) {
+    return `${usuario}***@${dominio}`
+  }
+  if (usuario.length === 2) {
+    return `${usuario[0]}*${usuario[1]}@${dominio}`
+  }
+  const primera = usuario[0]
+  const ultima = usuario[usuario.length - 1]
+  const asteriscos = '*'.repeat(usuario.length - 2)
+  return `${primera}${asteriscos}${ultima}@${dominio}`
+}
+
 export default function PaginaForgotPassword() {
   const [email, setEmail] = useState('')
   const [cargando, setCargando] = useState(false)
@@ -60,7 +78,7 @@ export default function PaginaForgotPassword() {
               <div>
                 <h2 className="text-lg font-bold text-white mb-2">¡Revisá tu casilla de correo!</h2>
                 <p className="text-slate-300 text-sm leading-relaxed">
-                  Hemos enviado un enlace seguro a <strong className="text-emerald-400">{email}</strong> para restablecer tu contraseña.
+                  Hemos enviado un enlace seguro a <strong className="text-emerald-400">{enmascararEmail(email)}</strong> para restablecer tu contraseña.
                 </p>
               </div>
 

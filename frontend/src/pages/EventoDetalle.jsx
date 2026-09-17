@@ -392,31 +392,47 @@ export default function PaginaEventoDetalle() {
           </div>
         </div>
 
-        {/* Card 2: Estado */}
-        <div className="bg-white p-3 sm:p-4 rounded-xl border border-gray-100 shadow-xs flex flex-col items-center justify-center text-center sm:flex-row sm:items-center sm:text-left gap-2 sm:gap-4 transition-all duration-200 hover:shadow-md hover:border-gray-200">
-          <div className={`p-2 sm:p-3 rounded-lg shrink-0 w-fit mx-auto sm:mx-0 ${
+        {/* Card 2: Estado y Veracidad del Cálculo */}
+        <div className="bg-white p-3 sm:p-4 rounded-xl border border-gray-100 shadow-xs flex flex-col items-center justify-center text-center sm:flex-row sm:items-center sm:text-left gap-2 sm:gap-3.5 transition-all duration-200 hover:shadow-md hover:border-gray-200">
+          <div className={`p-2 sm:p-2.5 rounded-lg shrink-0 w-fit mx-auto sm:mx-0 ${
             estado === 'Sin cálculo' ? 'bg-rose-50 text-rose-600' : estado === 'Pendiente' ? 'bg-amber-50 text-amber-600' : 'bg-emerald-50 text-emerald-600'
           }`}>
             <svg className="w-5 h-5 sm:w-6 sm:h-6" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24">
               <path strokeLinecap="round" strokeLinejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
             </svg>
           </div>
-          <div className="min-w-0 w-full sm:w-auto">
-            <p className="text-[10px] font-bold text-gray-400 uppercase tracking-wider">Estado</p>
-            <div className="mt-1 flex flex-wrap justify-center sm:justify-start gap-1">
-              <span className={`inline-flex items-center text-[10px] sm:text-xs font-bold px-2 py-0.5 rounded-full ${estadoClases}`}>
-                {estado}
-              </span>
-              {evento?.calculo_actual && (
-                <span className={`inline-flex items-center text-[10px] sm:text-xs font-bold px-2 py-0.5 rounded-full border ${
-                  evento.calculo_actual.estado === 'verificado'
-                    ? 'bg-green-50 text-green-700 border-green-200'
-                    : 'bg-amber-50 text-amber-700 border-amber-200'
+          <div className="min-w-0 w-full sm:w-auto flex-1">
+            {/* Estado y Veracidad en una misma fila alineados */}
+            <div className="flex flex-wrap items-center justify-center sm:justify-start gap-x-2.5 gap-y-1">
+              <div className="flex items-center gap-1">
+                <span className="text-[9px] font-bold text-gray-400 uppercase tracking-wider">Estado:</span>
+                <span className={`inline-flex items-center text-[9px] sm:text-[10px] font-bold px-2 py-0.5 rounded-full border shadow-2xs ${
+                  estado === 'Sin cálculo'
+                    ? 'bg-rose-50 text-rose-700 border-rose-200'
+                    : estado === 'Pendiente'
+                      ? 'bg-amber-50 text-amber-700 border-amber-200'
+                      : 'bg-emerald-50 text-emerald-700 border-emerald-200'
                 }`}>
-                  {evento.calculo_actual.estado === 'verificado' ? 'Verificado' : 'Estimado'}
+                  {estado === 'Pendiente' ? 'Cálculo Pendiente' : estado === 'Calculado' ? 'Cálculo Completado' : 'Sin cálculo'}
                 </span>
-              )}
+              </div>
+
+              <div className="flex items-center gap-1">
+                <span className="text-[9px] font-bold text-gray-400 uppercase tracking-wider">Veracidad del cálculo:</span>
+                <span className={`inline-flex items-center text-[9px] sm:text-[10px] font-bold px-2 py-0.5 rounded-full border shadow-2xs ${
+                  evento?.calculo_actual?.estado === 'verificado'
+                    ? 'bg-emerald-50 text-emerald-700 border-emerald-200'
+                    : evento?.calculo_actual
+                      ? 'bg-amber-50 text-amber-700 border-amber-200'
+                      : 'bg-gray-50 text-gray-400 border-gray-200'
+                }`}>
+                  {evento?.calculo_actual
+                    ? (evento.calculo_actual.estado === 'verificado' ? 'Verificado' : 'Estimado')
+                    : 'Sin cálculo'}
+                </span>
+              </div>
             </div>
+
             <p className="text-[9px] sm:text-[10px] text-gray-400 mt-1">Progreso actual</p>
           </div>
         </div>

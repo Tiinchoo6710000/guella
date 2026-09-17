@@ -97,7 +97,7 @@ export default function TarjetaEvento({ evento }) {
           to={`/eventos/${evento.id}/calculo`}
           className="flex-1 text-center py-2 sm:py-1.5 rounded-lg text-xs font-semibold text-white bg-indigo-600 hover:bg-indigo-700 active:bg-indigo-800 shadow-xs hover:shadow-none transition-all flex items-center justify-center min-h-[36px]"
         >
-          Calcular
+          {estado === 'Pendiente' ? 'Terminar Cálculo' : 'Calcular'}
         </Link>
       </div>
     </div>
