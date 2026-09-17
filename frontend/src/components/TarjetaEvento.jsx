@@ -19,8 +19,8 @@ export default function TarjetaEvento({ evento }) {
   return (
     <div className="bg-white rounded-xl border border-gray-200 shadow-sm hover:shadow-md transition-all duration-200 flex flex-col justify-between overflow-hidden group">
       {/* Header section with status badge */}
-      <div className="p-3 sm:p-4 flex-1 min-w-0">
-        <div className="flex items-center justify-between gap-2 mb-2.5">
+      <div className="p-3 sm:px-4 sm:pt-3.5 sm:pb-2.5 flex-1 min-w-0">
+        <div className="flex items-center justify-between gap-2 mb-2">
           <span className={`text-[10px] px-2 py-0.5 font-semibold rounded-full border ${estadoClases}`}>
             {estado}
           </span>
@@ -30,54 +30,54 @@ export default function TarjetaEvento({ evento }) {
         </div>
 
         {/* Title */}
-        <h3 className="font-bold text-gray-900 text-sm sm:text-base leading-tight mb-2.5 group-hover:text-indigo-600 transition-colors duration-150 truncate" title={evento.nombre}>
+        <h3 className="font-bold text-gray-900 text-sm sm:text-[15px] leading-tight mb-2 group-hover:text-indigo-600 transition-colors duration-150 truncate" title={evento.nombre}>
           {evento.nombre}
         </h3>
 
-        {/* Metadata Details Grid con estilo de chips */}
-        <div className="grid grid-cols-2 gap-2 my-2.5">
+        {/* Metadata Details Grid con estilo de chips en una sola línea */}
+        <div className="grid grid-cols-2 gap-1.5 sm:gap-2 mt-2 mb-1">
           {/* Fecha */}
-          <div className="flex items-center gap-1.5 p-1.5 sm:p-2 bg-gray-50/80 rounded-lg border border-gray-100 min-w-0" title={`Fecha: ${evento.fecha}`}>
-            <span className="shrink-0 text-xs sm:text-sm">📅</span>
-            <div className="min-w-0">
-              <p className="text-[9px] uppercase font-bold text-gray-400 leading-none mb-0.5">Fecha</p>
-              <p className="text-gray-800 font-semibold text-[11px] sm:text-xs truncate">{evento.fecha || '—'}</p>
+          <div className="flex items-center gap-1 sm:gap-1.5 p-1.5 sm:px-2 sm:py-1.5 bg-gray-50/80 rounded-lg border border-gray-100 min-w-0" title={`Fecha: ${evento.fecha}`}>
+            <span className="shrink-0 text-xs">📅</span>
+            <div className="min-w-0 flex-1">
+              <p className="text-[8px] sm:text-[8.5px] uppercase font-bold text-gray-400 leading-none mb-0.5 truncate">Fecha</p>
+              <p className="text-gray-800 font-semibold text-[9.5px] sm:text-[10.5px] leading-tight truncate whitespace-nowrap">{evento.fecha || '—'}</p>
             </div>
           </div>
 
           {/* Ubicación */}
-          <div className="flex items-center gap-1.5 p-1.5 sm:p-2 bg-gray-50/80 rounded-lg border border-gray-100 min-w-0" title={`Ubicación: ${ubicacion}`}>
-            <span className="shrink-0 text-xs sm:text-sm">📍</span>
-            <div className="min-w-0">
-              <p className="text-[9px] uppercase font-bold text-gray-400 leading-none mb-0.5">Ubicación</p>
-              <p className="text-gray-800 font-semibold text-[11px] sm:text-xs truncate">{ubicacion}</p>
+          <div className="flex items-center gap-1 sm:gap-1.5 p-1.5 sm:px-2 sm:py-1.5 bg-gray-50/80 rounded-lg border border-gray-100 min-w-0" title={`Ubicación: ${ubicacion}`}>
+            <span className="shrink-0 text-xs">📍</span>
+            <div className="min-w-0 flex-1">
+              <p className="text-[8px] sm:text-[8.5px] uppercase font-bold text-gray-400 leading-none mb-0.5 truncate">Ubicación</p>
+              <p className="text-gray-800 font-semibold text-[9.5px] sm:text-[10.5px] leading-tight truncate whitespace-nowrap">{ubicacion}</p>
             </div>
           </div>
 
           {/* Región */}
-          <div className="flex items-center gap-1.5 p-1.5 sm:p-2 bg-gray-50/80 rounded-lg border border-gray-100 min-w-0" title={`Región: ${evento.region || '—'}`}>
-            <span className="shrink-0 text-xs sm:text-sm">🌐</span>
-            <div className="min-w-0">
-              <p className="text-[9px] uppercase font-bold text-gray-400 leading-none mb-0.5">Región</p>
-              <p className="text-gray-800 font-semibold text-[11px] sm:text-xs truncate">{evento.region || '—'}</p>
+          <div className="flex items-center gap-1 sm:gap-1.5 p-1.5 sm:px-2 sm:py-1.5 bg-gray-50/80 rounded-lg border border-gray-100 min-w-0" title={`Región: ${evento.region || '—'}`}>
+            <span className="shrink-0 text-xs">🌐</span>
+            <div className="min-w-0 flex-1">
+              <p className="text-[8px] sm:text-[8.5px] uppercase font-bold text-gray-400 leading-none mb-0.5 truncate">Región</p>
+              <p className="text-gray-800 font-semibold text-[9.5px] sm:text-[10.5px] leading-tight truncate whitespace-nowrap">{evento.region || '—'}</p>
             </div>
           </div>
 
           {/* Productor */}
-          <div className="flex items-center gap-1.5 p-1.5 sm:p-2 bg-gray-50/80 rounded-lg border border-gray-100 min-w-0" title={`Productor: ${productorNombre}`}>
-            <span className="shrink-0 text-xs sm:text-sm">👤</span>
-            <div className="min-w-0">
-              <p className="text-[9px] uppercase font-bold text-gray-400 leading-none mb-0.5">Productor</p>
-              <p className="text-gray-800 font-semibold text-[11px] sm:text-xs truncate">{productorNombre}</p>
+          <div className="flex items-center gap-1 sm:gap-1.5 p-1.5 sm:px-2 sm:py-1.5 bg-gray-50/80 rounded-lg border border-gray-100 min-w-0" title={`Productor: ${productorNombre}`}>
+            <span className="shrink-0 text-xs">👤</span>
+            <div className="min-w-0 flex-1">
+              <p className="text-[8px] sm:text-[8.5px] uppercase font-bold text-gray-400 leading-none mb-0.5 truncate">Productor</p>
+              <p className="text-gray-800 font-semibold text-[9.5px] sm:text-[10.5px] leading-tight truncate whitespace-nowrap">{productorNombre}</p>
             </div>
           </div>
 
           {/* Cantidad de Asistentes */}
-          <div className="col-span-2 flex items-center gap-1.5 p-1.5 sm:p-2 bg-indigo-50/50 rounded-lg border border-indigo-100/70 min-w-0" title={`Asistentes: ${evento.cantidad_asistentes}`}>
-            <span className="shrink-0 text-xs sm:text-sm">👥</span>
-            <div className="min-w-0">
-              <p className="text-[9px] uppercase font-bold text-indigo-400 leading-none mb-0.5">Asistentes</p>
-              <p className="text-indigo-950 font-bold text-[11px] sm:text-xs truncate">
+          <div className="col-span-2 flex items-center gap-1.5 p-1.5 sm:px-2 sm:py-1.5 bg-indigo-50/50 rounded-lg border border-indigo-100/70 min-w-0" title={`Asistentes: ${evento.cantidad_asistentes}`}>
+            <span className="shrink-0 text-xs">👥</span>
+            <div className="min-w-0 flex-1 flex items-center justify-between gap-2">
+              <p className="text-[8.5px] sm:text-[9px] uppercase font-bold text-indigo-400 leading-none truncate">Asistentes</p>
+              <p className="text-indigo-950 font-bold text-[9.5px] sm:text-[10.5px] leading-tight truncate whitespace-nowrap">
                 {Number(evento.cantidad_asistentes || 0).toLocaleString('es-AR')} asistentes
               </p>
             </div>
