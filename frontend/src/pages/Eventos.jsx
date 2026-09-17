@@ -152,8 +152,8 @@ export default function PaginaEventos() {
             </div>
 
             <div className="flex items-center gap-2">
-              {/* Indicador interactivo sutil de deslizamiento en móvil */}
-              <span className="sm:hidden inline-flex items-center gap-1.5 text-[10.5px] font-semibold text-indigo-700 bg-indigo-50/90 border border-indigo-200/70 px-2.5 py-1 rounded-full shadow-2xs">
+              {/* Indicador interactivo sutil de deslizamiento en móvil y tablet */}
+              <span className="lg:hidden inline-flex items-center gap-1.5 text-[10.5px] font-semibold text-indigo-700 bg-indigo-50/90 border border-indigo-200/70 px-2.5 py-1 rounded-full shadow-2xs">
                 <span>Deslizá filtros</span>
                 <svg className="w-3.5 h-3.5 text-indigo-600 animate-nudge-x" fill="none" stroke="currentColor" strokeWidth="2.5" viewBox="0 0 24 24">
                   <path strokeLinecap="round" strokeLinejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
@@ -171,10 +171,10 @@ export default function PaginaEventos() {
             </div>
           </div>
 
-          {/* selectores secundarios deslizables horizontalmente en móvil */}
-          <div className="flex sm:grid sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-2.5 sm:gap-3 overflow-x-auto pb-2 sm:pb-0 custom-scrollbar scroll-smooth pt-1">
+          {/* selectores secundarios deslizables horizontalmente en móvil y tablets */}
+          <div className="flex lg:grid lg:grid-cols-5 gap-2.5 lg:gap-3 overflow-x-auto pb-2 lg:pb-0 custom-scrollbar scroll-smooth pt-1">
           {/* Productor */}
-          <div className="min-w-[155px] sm:min-w-0 shrink-0 sm:shrink space-y-1">
+          <div className="min-w-[160px] lg:min-w-0 shrink-0 lg:shrink space-y-1">
             <label className="block text-[11px] font-medium text-gray-500">Productor</label>
             <div className="relative">
               <select
@@ -196,7 +196,7 @@ export default function PaginaEventos() {
           </div>
 
           {/* Orden de Carga */}
-          <div className="min-w-[155px] sm:min-w-0 shrink-0 sm:shrink space-y-1">
+          <div className="min-w-[160px] lg:min-w-0 shrink-0 lg:shrink space-y-1">
             <label className="block text-[11px] font-medium text-gray-500">Orden de carga</label>
             <div className="relative">
               <select
@@ -216,7 +216,7 @@ export default function PaginaEventos() {
           </div>
 
           {/* Región */}
-          <div className="min-w-[155px] sm:min-w-0 shrink-0 sm:shrink space-y-1">
+          <div className="min-w-[160px] lg:min-w-0 shrink-0 lg:shrink space-y-1">
             <label className="block text-[11px] font-medium text-gray-500">Región</label>
             <div className="relative">
               <select
@@ -238,7 +238,7 @@ export default function PaginaEventos() {
           </div>
 
           {/* Asistentes */}
-          <div className="min-w-[155px] sm:min-w-0 shrink-0 sm:shrink space-y-1">
+          <div className="min-w-[160px] lg:min-w-0 shrink-0 lg:shrink space-y-1">
             <label className="block text-[11px] font-medium text-gray-500">Asistentes</label>
             <div className="relative">
               <select
@@ -260,7 +260,7 @@ export default function PaginaEventos() {
           </div>
 
           {/* Ordenar por Cálculo */}
-          <div className="min-w-[155px] sm:min-w-0 shrink-0 sm:shrink space-y-1">
+          <div className="min-w-[160px] lg:min-w-0 shrink-0 lg:shrink space-y-1">
             <label className="block text-[11px] font-medium text-gray-500">Ordenar huella</label>
             <div className="relative">
               <select

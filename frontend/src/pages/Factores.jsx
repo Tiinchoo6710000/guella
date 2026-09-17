@@ -122,8 +122,8 @@ export default function PaginaFactores() {
           </div>
 
           <div className="flex items-center gap-2">
-            {/* Indicador interactivo sutil de deslizamiento en móvil */}
-            <span className="sm:hidden inline-flex items-center gap-1.5 text-[10.5px] font-semibold text-emerald-700 bg-emerald-50/90 border border-emerald-200/70 px-2.5 py-1 rounded-full shadow-2xs">
+            {/* Indicador interactivo sutil de deslizamiento en móvil y tablet */}
+            <span className="lg:hidden inline-flex items-center gap-1.5 text-[10.5px] font-semibold text-emerald-700 bg-emerald-50/90 border border-emerald-200/70 px-2.5 py-1 rounded-full shadow-2xs">
               <span>Deslizá filtros</span>
               <svg className="w-3.5 h-3.5 text-emerald-600 animate-nudge-x" fill="none" stroke="currentColor" strokeWidth="2.5" viewBox="0 0 24 24">
                 <path strokeLinecap="round" strokeLinejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
@@ -141,9 +141,9 @@ export default function PaginaFactores() {
           </div>
         </div>
 
-        <div className="flex sm:grid sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-2.5 sm:gap-3 overflow-x-auto pb-2 sm:pb-0 custom-scrollbar scroll-smooth">
+        <div className="flex lg:grid lg:grid-cols-5 gap-2.5 lg:gap-3 overflow-x-auto pb-2 lg:pb-0 custom-scrollbar scroll-smooth">
           {/* Región */}
-          <div className="min-w-[155px] sm:min-w-0 shrink-0 sm:shrink space-y-1">
+          <div className="min-w-[160px] lg:min-w-0 shrink-0 lg:shrink space-y-1">
             <label className="block text-[11px] font-medium text-gray-500">Región</label>
             <div className="relative">
               <select
@@ -165,7 +165,7 @@ export default function PaginaFactores() {
           </div>
 
           {/* Categoría */}
-          <div className="min-w-[155px] sm:min-w-0 shrink-0 sm:shrink space-y-1">
+          <div className="min-w-[160px] lg:min-w-0 shrink-0 lg:shrink space-y-1">
             <label className="block text-[11px] font-medium text-gray-500">Categoría</label>
             <div className="relative">
               <select
@@ -187,7 +187,7 @@ export default function PaginaFactores() {
           </div>
 
           {/* Versión */}
-          <div className="min-w-[155px] sm:min-w-0 shrink-0 sm:shrink space-y-1">
+          <div className="min-w-[160px] lg:min-w-0 shrink-0 lg:shrink space-y-1">
             <label className="block text-[11px] font-medium text-gray-500">Versión</label>
             <div className="relative">
               <select
@@ -210,7 +210,7 @@ export default function PaginaFactores() {
           </div>
 
           {/* Vigencia */}
-          <div className="min-w-[155px] sm:min-w-0 shrink-0 sm:shrink space-y-1">
+          <div className="min-w-[160px] lg:min-w-0 shrink-0 lg:shrink space-y-1">
             <label className="block text-[11px] font-medium text-gray-500">Vigencia (Año)</label>
             <div className="relative">
               <select
@@ -232,7 +232,7 @@ export default function PaginaFactores() {
           </div>
 
           {/* Fuente */}
-          <div className="min-w-[155px] sm:min-w-0 shrink-0 sm:shrink space-y-1">
+          <div className="min-w-[160px] lg:min-w-0 shrink-0 lg:shrink space-y-1">
             <label className="block text-[11px] font-medium text-gray-500">Fuente</label>
             <div className="relative">
               <select
