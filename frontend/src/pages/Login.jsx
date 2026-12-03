@@ -2,6 +2,7 @@ import { useState } from 'react'
 import { useNavigate, Link } from 'react-router-dom'
 import clienteApi from '../api/clienteApi'
 import { useAuth } from '../context/AuthContext'
+import FooterMarcaMn from '../components/FooterMarcaMn'
 
 export default function PaginaLogin() {
   const [email, setEmail] = useState('')
@@ -162,6 +163,10 @@ export default function PaginaLogin() {
           <p className="text-center text-slate-600 text-xs mt-6">
             Plataforma de Medición, Reporte y Verificación de Huella de Carbono
           </p>
+
+          <div className="mt-4 flex justify-center">
+            <FooterMarcaMn tema="oscuro" />
+          </div>
         </div>
       </div>
     </div>

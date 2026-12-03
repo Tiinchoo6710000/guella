@@ -5,6 +5,7 @@ import GraficoBarrasPublico from '../components/publico/GraficoBarrasPublico'
 import GraficoTortaPublico from '../components/publico/GraficoTortaPublico'
 import { agruparPorCampo } from '../utilidades/agruparCalculo'
 import LoadingSpinner from '../components/LoadingSpinner'
+import FooterMarcaMn from '../components/FooterMarcaMn'
 
 export default function PaginaPublica() {
   const { slug } = useParams()
@@ -468,6 +469,10 @@ export default function PaginaPublica() {
         {/* Footer legal discreto */}
         <div className="text-center mt-6 text-xs text-slate-500">
           <span>© {new Date().getFullYear()} Güella</span>
+        </div>
+
+        <div className="mt-5 flex justify-center">
+          <FooterMarcaMn tema="oscuro" variante="destacado" />
         </div>
       </footer>
     </div>
